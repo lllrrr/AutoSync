@@ -411,6 +411,8 @@ git clone --depth 1 https://github.com/Wenjw28/luci-app-reboot reboot1 && mv -n 
 git clone --depth 1 https://github.com/xuanranran/luci-app-device-access
 git clone --depth 1 https://github.com/szwjp/luci-app-ipsec-vpnd
 git clone --depth 1 https://github.com/OpenSourceVision/WrtBox
+git clone --depth 1 https://github.com/iiibeloved/luci-app-menusort
+git clone --depth 1 https://github.com/Peanut7255/luci-app-autobackup
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
