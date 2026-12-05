@@ -419,6 +419,7 @@ git clone --depth 1 https://github.com/tuntun2019/luci-app-pushtools
 git clone --depth 1 https://github.com/kunxiang1/luci-app-lanmon
 git clone --depth 1 https://github.com/wn2try/luci-app-ptb ptb1 && mv -n ptb1/*ptb* ./; rm -rf ptb1
 git clone --depth 1 https://github.com/Cipher2020/luci-app-terminal-manager terminal1 && mv -n terminal1/*terminal* ./; rm -rf terminal1
+git clone --depth 1 https://github.com/janany520/luci-app-samba-gui
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
