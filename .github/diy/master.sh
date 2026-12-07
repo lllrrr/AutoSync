@@ -424,6 +424,10 @@ git clone --depth 1 https://github.com/janany520/luci-app-samba-gui
 git clone --depth 1 https://github.com/Arthur97172/luci-app-switch-manager
 git clone --depth 1 https://github.com/huladabang/luci-theme-maofan maofan1 && mv -n maofan1/packages/* ./; rm -rf maofan1
 git clone --depth 1 https://github.com/huladabang/luci-app-device-gateway
+git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon
+git clone --depth 1 https://github.com/itsmaiGe/luci-theme-7dollar
+git clone --depth 1 https://github.com/zzsj0928/luci-theme-liquid
+git clone --depth 1 https://github.com/hakureiyuyuko/luci-theme-ctmodem ctmodem1 && mv -n ctmodem1/*ctmodem* ./; rm -rf ctmodem1
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
