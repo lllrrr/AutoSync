@@ -257,6 +257,7 @@ git clone --depth 1 https://github.com/animegasan/luci-app-droidmodem
 git clone --depth 1 https://github.com/lvqier/luci-app-dnsmasq-ipset
 #git clone --depth 1 https://github.com/chenmozhijin/turboacc turboacc1 && mv -n turboacc1/luci-app-turboacc ./; rm -rf turboacc1
 #git clone -b package --depth 1 https://github.com/chenmozhijin/turboacc turboacc-packages
+git clone --depth 1 https://github.com/Arthur97172/luci-app-turboacc
 git clone --depth 1 https://github.com/lucikap/luci-app-nettask nettask1 && mv -n nettask1/*nettask ./; rm -rf nettask1
 git clone --depth 1 https://github.com/torguardvpn/luci-app-easymesh
 #git clone --depth 1 https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest cloudflarespeedtest1 && mv -n cloudflarespeedtest1/applications/luci-app-cloudflarespeedtest ./; rm -rf cloudflarespeedtest1
@@ -428,6 +429,7 @@ git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon
 git clone --depth 1 https://github.com/itsmaiGe/luci-theme-7dollar
 git clone --depth 1 https://github.com/zzsj0928/luci-theme-liquid
 git clone --depth 1 https://github.com/hakureiyuyuko/luci-theme-ctmodem ctmodem1 && mv -n ctmodem1/*ctmodem* ./; rm -rf ctmodem1
+git clone --depth 1 https://github.com/Arthur97172/luci-app-online-upgrade
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
