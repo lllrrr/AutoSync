@@ -391,11 +391,9 @@ git clone --depth 1 https://github.com/altman08/luci-app-virtualhere virtualhere
 #git clone --depth 1 https://github.com/hhCodingCat/luci-app-shellcrash
 git clone --depth 1 https://github.com/sbitoh/luci-app-dailyreport
 git clone --depth 1 https://github.com/eamonxg/luci-theme-shadcn
-git clone --depth 1 https://github.com/Arthur97172/luci-app-tasks
 git clone --depth 1 https://github.com/urbanescavenger/luci-app-passwall-speedtest
 git clone --depth 1 https://github.com/Tom13908/luci-app-trusted
 git clone --depth 1 https://github.com/Shuery-Shuai/LuciRtfwUpgrade LuciRtfwUpgrade1 && mv -n LuciRtfwUpgrade1/luci-app-rtfwupgrade ./; rm -rf LuciRtfwUpgrade1
-git clone --depth 1 https://github.com/Arthur97172/luci-app-smartnetpilot
 git clone --depth 1 https://github.com/LianXia233/luci-app-smartmwan
 git clone --depth 1 https://github.com/xuyongroger/luci-app-server-ctl server-ctl1 && mv -n server-ctl1/luci-app-server-ctl ./; rm -rf server-ctl1
 git clone --depth 1 https://github.com/meesii/luci-app-webrtc-guard
@@ -423,16 +421,21 @@ git clone --depth 1 https://github.com/wn2try/luci-app-ptb ptb1 && mv -n ptb1/*p
 git clone --depth 1 https://github.com/Cipher2020/luci-app-terminal-manager terminal1 && mv -n terminal1/*terminal* ./; rm -rf terminal1
 git clone --depth 1 https://github.com/janany520/luci-app-samba-gui
 git clone --depth 1 https://github.com/Arthur97172/luci-app-switch-manager
+git clone --depth 1 https://github.com/Arthur97172/luci-app-online-upgrade
+git clone --depth 1 https://github.com/Arthur97172/luci-app-dashboard
+git clone --depth 1 https://github.com/Arthur97172/luci-app-tasks
+git clone --depth 1 https://github.com/Arthur97172/luci-app-smartnetpilot
 git clone --depth 1 https://github.com/huladabang/luci-theme-maofan maofan1 && mv -n maofan1/packages/* ./; rm -rf maofan1
 git clone --depth 1 https://github.com/huladabang/luci-app-device-gateway
 git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon
 git clone --depth 1 https://github.com/itsmaiGe/luci-theme-7dollar
 git clone --depth 1 https://github.com/zzsj0928/luci-theme-liquid
 git clone --depth 1 https://github.com/hakureiyuyuko/luci-theme-ctmodem ctmodem1 && mv -n ctmodem1/*ctmodem* ./; rm -rf ctmodem1
-git clone --depth 1 https://github.com/Arthur97172/luci-app-online-upgrade
 git clone --depth 1 https://github.com/ps2zhuantou/luci-app-sidebypass sidebypass1 && mv -n sidebypass1/*sidebypass* ./; rm -rf sidebypass1
 git clone --depth 1 https://github.com/charleschan2006-alias/luci-app-opengnb
 git clone --depth 1 https://github.com/sammy0101/luci-app-cfip
+git clone --depth 1 https://github.com/MoyuyuZZZ/luci-app-mosdns-ui
+
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
 #git clone --depth 1 https://github.com/kenzok78/luci-app-gost
