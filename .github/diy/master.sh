@@ -157,7 +157,7 @@ git clone --depth 1 https://github.com/sirpdboy/luci-app-adguardhome adguardhome
 git clone --depth 1 https://github.com/Ozero-top/luci-app-adguardhome-lite adguardhome3 && mv -n adguardhome3/src/*adguardhome* ./; rm -rf adguardhome3
 #sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/luasrc/controller/adguardhome_lite.lua
 sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh-cn/luci-app-adguardhome-lite.po
-sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh_Hans/luci-app-adguardhome-lite.po
+#sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh_Hans/luci-app-adguardhome-lite.po
 sed -i '/项目/d' luci-app-adguardhome-lite/luasrc/view/adguardhome_lite/panel/footer.htm
 git clone --depth 1 https://github.com/sirpdboy/luci-app-advanced
 git clone --depth 1 https://github.com/sirpdboy/luci-app-advancedplus
@@ -295,9 +295,9 @@ git clone --depth 1 https://github.com/alrescha79-cmd/luci-app-ipinfo-mod
 git clone --depth 1 https://github.com/aurelius1688/luci-app-hardware-monitor hardware-monitor1 && mv -n hardware-monitor1/luci-app-hardware-monitor ./; rm -rf hardware-monitor1
 git clone --depth 1 https://github.com/niki-no/luci-app-mydomain mydomain1 && mv -n mydomain1/luci-app-mydomain ./; rm -rf mydomain1
 git clone --depth 1 https://github.com/LazuliKao/luci-app-portweaver portweaver1 && mv -n portweaver1/package/*portweaver* ./; rm -rf portweaver1
-git clone --depth 1 https://github.com/hxzlplp7/luci-app-argo
-git clone --depth 1 https://github.com/hxzlplp7/luci-app-warp
-git clone --depth 1 https://github.com/hxzlplp7/luci-app-socks-clash
+#git clone --depth 1 https://github.com/hxzlplp7/luci-app-argo
+#git clone --depth 1 https://github.com/hxzlplp7/luci-app-warp
+#git clone --depth 1 https://github.com/hxzlplp7/luci-app-socks-clash
 git clone --depth 1 https://github.com/kuoruan/openwrt-upx upx1 && mv -n upx1/{ucl,upx} ./; rm -rf upx1
 git clone --depth 1 https://github.com/davidu2003/luci-app-httping
 git clone --depth 1 https://github.com/onchina/luci-app-nvr
@@ -432,7 +432,7 @@ git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon
 git clone --depth 1 https://github.com/itsmaiGe/luci-theme-7dollar
 git clone --depth 1 https://github.com/zzsj0928/luci-theme-liquid
 git clone --depth 1 https://github.com/hakureiyuyuko/luci-theme-ctmodem ctmodem1 && mv -n ctmodem1/*ctmodem* ./; rm -rf ctmodem1
-git clone --depth 1 https://github.com/ps2zhuantou/luci-app-sidebypass sidebypass1 && mv -n sidebypass1/*sidebypass* ./; rm -rf sidebypass1
+#git clone --depth 1 https://github.com/ps2zhuantou/luci-app-sidebypass sidebypass1 && mv -n sidebypass1/*sidebypass* ./; rm -rf sidebypass1
 git clone --depth 1 https://github.com/charleschan2006-alias/luci-app-opengnb
 git clone --depth 1 https://github.com/sammy0101/luci-app-cfip
 git clone --depth 1 https://github.com/MoyuyuZZZ/luci-app-mosdns-ui
