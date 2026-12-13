@@ -426,7 +426,9 @@ git clone --depth 1 https://github.com/Cipher2020/luci-app-terminal-manager term
 git clone --depth 1 https://github.com/janany520/luci-app-samba-gui
 git clone --depth 1 https://github.com/Arthur97172/luci-app-switch-manager
 git clone --depth 1 https://github.com/Arthur97172/luci-app-online-upgrade
-git clone --depth 1 https://github.com/Arthur97172/luci-app-dashboard
+#git clone --depth 1 https://github.com/Arthur97172/luci-app-dashboard
+git clone --depth 1 https://github.com/Arthur97172/luci-app-sysdashboard
+git clone --depth 1 https://github.com/Arthur97172/luci-app-adguardhome-plus
 git clone --depth 1 https://github.com/Arthur97172/luci-app-tasks
 git clone --depth 1 https://github.com/Arthur97172/luci-app-smartnetpilot
 git clone --depth 1 https://github.com/huladabang/luci-theme-maofan maofan1 && mv -n maofan1/packages/* ./; rm -rf maofan1
@@ -439,6 +441,8 @@ git clone --depth 1 https://github.com/hakureiyuyuko/luci-theme-ctmodem ctmodem1
 git clone --depth 1 https://github.com/charleschan2006-alias/luci-app-opengnb
 git clone --depth 1 https://github.com/sammy0101/luci-app-cfip
 git clone --depth 1 https://github.com/MoyuyuZZZ/luci-app-mosdns-ui
+git clone --depth 1 https://github.com/tcpqueue/luci-app-easynet
+git clone --depth 1 https://github.com/Wenjw28/luci-app-ontoneshot
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
