@@ -444,6 +444,8 @@ git clone --depth 1 https://github.com/MoyuyuZZZ/luci-app-mosdns-ui
 git clone --depth 1 https://github.com/tcpqueue/luci-app-easynet
 git clone --depth 1 https://github.com/Wenjw28/luci-app-ontoneshot
 git clone --depth 1 https://github.com/ycscg-org/luci-app-vnt2-web
+git clone --depth 1 https://github.com/weicaixian86/luci-app-statedata
+git clone --depth 1 https://github.com/traceless/luci-app-wgmanager wgmanager1 && mv -n wgmanager1/*wgmanager* ./; rm -rf wgmanager1
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-rustdesk-server applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
