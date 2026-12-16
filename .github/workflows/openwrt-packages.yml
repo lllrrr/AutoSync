@@ -7,7 +7,7 @@ on:
       - '.github/diy/master.sh'
   schedule:
     # 上海时间 08:00–24:00，每 2 小时一次（UTC 00:00–16:00）
-    - cron: '0 0-16/2 * * *'
+    - cron: '0 22,0,2,4,6,8,10,12,14,16 * * *'
   repository_dispatch:
   workflow_dispatch:
     inputs:
