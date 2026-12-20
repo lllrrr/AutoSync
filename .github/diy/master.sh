@@ -117,7 +117,7 @@ git clone --depth 1 https://github.com/sakura-builder1/luci-app-wolplus
 git clone --depth 1 https://github.com/isalikai/luci-app-owq-wol
 #git clone --depth 1 https://github.com/pymumu/openwrt-smartdns smartdns
 git clone --depth 1 https://github.com/pymumu/luci-app-smartdns
-#sed -i '1711,1734d' luci-app-smartdns/htdocs/luci-static/resources/view/smartdns/smartdns.js
+sed -i '1690,1713d' luci-app-smartdns/htdocs/luci-static/resources/view/smartdns/smartdns.js
 #git clone --depth 1 https://github.com/yichya/luci-app-xray
 #git clone --depth 1 https://github.com/liudf0716/luci-app-xfrpc
 git clone -b dev --depth 1 https://github.com/justice2001/luci-app-multi-frpc
