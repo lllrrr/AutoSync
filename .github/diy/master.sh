@@ -50,6 +50,7 @@ git clone --depth 1 https://github.com/teleostnacl/luci-app-qbittorrent-static q
 git clone --depth 1 https://github.com/sbwml/luci-app-quickfile quickfile1 && mv -n quickfile1/*quickfile ./; rm -rf quickfile1
 git clone --depth 1 https://github.com/sbwml/luci-app-ramfree
 git clone --depth 1 https://github.com/sbwml/luci-app-smbuser
+sed -i "s#Samba4 用户管理#SMB用户管理#g" luci-app-smbuser/po/zh-cn/smbuser.po
 git clone --depth 1 https://github.com/sbwml/luci-app-webdav
 git clone -b 27.x --depth 1 https://github.com/sbwml/packages_lang_golang golang
 #sed -i "s#GO_VERSION_PATCH:=6#GO_VERSION_PATCH:=7#g" golang/golang/Makefile
@@ -116,7 +117,7 @@ git clone --depth 1 https://github.com/sakura-builder1/luci-app-wolplus
 git clone --depth 1 https://github.com/isalikai/luci-app-owq-wol
 #git clone --depth 1 https://github.com/pymumu/openwrt-smartdns smartdns
 git clone --depth 1 https://github.com/pymumu/luci-app-smartdns
-sed -i '1711,1734d' luci-app-smartdns/htdocs/luci-static/resources/view/smartdns/smartdns.js
+#sed -i '1711,1734d' luci-app-smartdns/htdocs/luci-static/resources/view/smartdns/smartdns.js
 #git clone --depth 1 https://github.com/yichya/luci-app-xray
 #git clone --depth 1 https://github.com/liudf0716/luci-app-xfrpc
 git clone -b dev --depth 1 https://github.com/justice2001/luci-app-multi-frpc
@@ -312,6 +313,7 @@ git clone --depth 1 https://github.com/science2468/luci-app-hev-scoks5-tunnel
 git clone --depth 1 https://github.com/MayflyDestiny/luci-app-mosdns-panel mosdns-panel1 && mv -n mosdns-panel1/luci-app-mosdns-panel ./; rm -rf mosdns-panel1
 git clone --depth 1 https://github.com/zouzonghao/luci-app-dufs
 sed -i "s#%y%m%d-%H%M#%y%m%d.%H%M#g" luci-app-dufs/Makefile
+sed -i "s#Dufs 文件服务#Dufs#g" luci-app-dufs/root/usr/share/luci/menu.d/luci-app-dufs.json
 git clone --depth 1 https://github.com/findnr/findnr-feeds findnr1 && mv -n findnr1/{luci-*,cymfrp} ./; rm -rf findnr1
 git clone --depth 1 https://github.com/LIKE2000-ART/luci-app-picoclaw picoclaw1 && mv -n picoclaw1/*picoclaw ./; rm -rf picoclaw1
 #git clone --depth 1 https://github.com/GennKann/luci-app-picoclaw picoclaw1 && mv -n picoclaw1/*picoclaw ./; rm -rf picoclaw1
