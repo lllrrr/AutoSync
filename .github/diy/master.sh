@@ -137,6 +137,7 @@ sed -i 's/github.moeyy.xyz/gh-proxy.com/g' luci-app-vnt/root/etc/init.d/vnt
 sed -i 's/gh.llkk.cc/github.akams.cn/g' luci-app-vnt/root/etc/init.d/vnt
 sed -i 's/config_get_bool web_wan "\$web_wan"/config_get_bool web_wan "\$cfg"/' luci-app-vnt/root/etc/init.d/vnt
 sed -i '/uci set firewall.vntsweb.enabled="1"/a\		else\n		   uci -q delete firewall.vntsweb' luci-app-vnt/root/etc/init.d/vnt
+git clone --depth 1 https://github.com/ycscg-org/luci-app-vnt1
 git clone --depth 1 https://github.com/whzhni1/luci-app-vnt2 vnt2 && mv -n vnt2/*vnt* ./; rm -rf vnt2
 #git clone --depth 1 https://github.com/weicaixian86/luci-app-vnt2 vnt2 && mv -n vnt2/*vnt2 ./; rm -rf vnt2
 git clone --depth 1 https://github.com/weicaixian86/luci-app-vnt2cli vnt2cli && mv -n vnt2cli/*vnt2cli ./; rm -rf vnt2cli
