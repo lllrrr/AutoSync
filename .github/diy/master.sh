@@ -164,7 +164,7 @@ git clone --depth 1 https://github.com/sirpdboy/luci-app-adguardhome adguardhome
 #git clone --depth 1 https://github.com/w9315273/luci-app-adguardhome
 git clone --depth 1 https://github.com/Ozero-top/luci-app-adguardhome-lite adguardhome3 && mv -n adguardhome3/src/*adguardhome* ./; rm -rf adguardhome3
 sed -i 's#translate("AdGuard Home Admin Center")#"AGH管理中心"#g' luci-app-adguardhome-lite/luasrc/controller/adguardhome_lite.lua
-#sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh-cn/luci-app-adguardhome-lite.po
+sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh-cn/luci-app-adguardhome-lite.po
 #sed -i 's#"AdGuard Home 管理中心"#"AGH管理中心"#g' luci-app-adguardhome-lite/po/zh_Hans/luci-app-adguardhome-lite.po
 sed -i '/项目/d' luci-app-adguardhome-lite/luasrc/view/adguardhome_lite/panel/footer.htm
 git clone --depth 1 https://github.com/sirpdboy/luci-app-advanced
