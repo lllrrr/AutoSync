@@ -364,10 +364,10 @@ git clone --depth 1 https://github.com/haixing1001/luci-app-singbox-server singb
 git clone --depth 1 https://github.com/BlueSky16st/luci-app-flowlens
 git clone --depth 1 https://github.com/home16668/luci-app-quickfile-go quickfile2 && mv -n quickfile2/luci-app-quickfile-go ./; rm -rf quickfile2
 git clone --depth 1 https://github.com/hello-yunshu/luci-app-cloudflare-ip cloudflare2 && mv -n cloudflare2/package/luci-app-cloudflare-ip ./; rm -rf cloudflare2
-git clone --depth 1 https://github.com/r1172464137/luci-app-devman devman2 && mv -n devman2/*devman ./; rm -rf devman2
-git clone --depth 1 https://github.com/szwjp/luci-app-nginx-console
 git clone --depth 1 https://github.com/hello-yunshu/luci-app-nginx-manager
 git clone --depth 1 https://github.com/hello-yunshu/luci-app-upnp-nat-relay
+git clone --depth 1 https://github.com/r1172464137/luci-app-devman devman2 && mv -n devman2/*devman ./; rm -rf devman2
+git clone --depth 1 https://github.com/szwjp/luci-app-nginx-console
 #git clone --depth 1 https://github.com/svenshi/luci-app-oxidns
 #git clone --depth 1 https://github.com/hahaher123/luci-app-oxidns
 #git clone --depth 1 https://github.com/Arthur97172/luci-app-oxidns
