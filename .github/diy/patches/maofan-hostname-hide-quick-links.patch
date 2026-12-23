@@ -1,0 +1,64 @@
+diff --git a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
+index 654164a..eabf63c 100644
+--- a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
++++ b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
+@@ -1915,7 +1915,7 @@ function mount(root, api) {
+ 
+ 		root.replaceChildren();
+ 
+-		// Top bar: Model + optional Update Pill + Reboot
++		// Top bar: Hostname + optional Update Pill + Reboot
+ 		var modelEl = el('strong', 'mf-model', 'Router');
+ 		var updatePill = el('button', 'mf-update-pill', '');
+ 		updatePill.type = 'button';
+@@ -2351,14 +2351,10 @@ function mount(root, api) {
+ 		var quickCard = el('section', 'mf-card mf-quick-card');
+ 		var quickGrid = add(el('div', 'mf-quick-grid'), [
+ 			add(el('a', 'mf-quick-item'), [icon('wired', 'mf-ico'), el('span', '', '网络接口')]),
+-			add(el('a', 'mf-quick-item'), [icon('alert', 'mf-ico'), el('span', '', '防火墙')]),
+-			add(el('a', 'mf-quick-item'), [icon('clock', 'mf-ico'), el('span', '', '系统日志')]),
+-			add(el('a', 'mf-quick-item'), [icon('disk', 'mf-ico'), el('span', '', '软件包')])
++			add(el('a', 'mf-quick-item'), [icon('alert', 'mf-ico'), el('span', '', '防火墙')])
+ 		]);
+ 		quickGrid.children[0].href = urls.network || '/cgi-bin/luci/admin/network/network';
+ 		quickGrid.children[1].href = urls.firewall || '/cgi-bin/luci/admin/network/firewall';
+-		quickGrid.children[2].href = urls.syslog || '/cgi-bin/luci/admin/status/syslog';
+-		quickGrid.children[3].href = urls.software || '/cgi-bin/luci/admin/system/package-manager';
+ 		add(quickCard, [cardHeader('devices', '常用入口', ''), quickGrid]);
+ 		quickCard.style.display = 'none';
+ 
+@@ -2867,7 +2863,7 @@ function mount(root, api) {
+ 
+ 		latest = s;
+ 
+-		var modelName = (s.board && s.board.model) || 'OpenWrt';
++		var modelName = (s.board && (s.board.hostname || s.board.model)) || 'Router';
+ 		setText(ui.modelEl, modelName);
+ 		if (s.update)
+ 			maybeCheckUpdate(s.update);
+diff --git a/maofan-data/root/usr/share/maofan/snapshot.uc b/maofan-data/root/usr/share/maofan/snapshot.uc
+index 8eefe82..6bdb182 100644
+--- a/maofan-data/root/usr/share/maofan/snapshot.uc
++++ b/maofan-data/root/usr/share/maofan/snapshot.uc
+@@ -1550,6 +1550,13 @@ if (!nat) {
+ 	}
+ }
+ 
++function board_hostname(b) {
++	let host = trim('' + (b?.hostname ?? ''));
++	if (!length(host))
++		host = trim(fs.readfile('/proc/sys/kernel/hostname') ?? '');
++	return host;
++}
++
+ function clean_board_model(b) {
+ 	let raw = trim('' + (b?.model ?? ''));
+ 	// Strip useless x86 DMI placeholder tokens like "Default string", "To be filled by O.E.M."
+@@ -1569,6 +1576,7 @@ let response = {
+ 	uptime: info.uptime,
+ 	board: {
+ 		model: clean_board_model(board),
++		hostname: board_hostname(board),
+ 		release: board.release?.description
+ 	},
+ 	wan: {
