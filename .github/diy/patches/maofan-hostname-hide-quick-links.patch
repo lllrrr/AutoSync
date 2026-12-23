@@ -1,5 +1,5 @@
 diff --git a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
-index 654164a..eabf63c 100644
+index 654164a..0c43d01 100644
 --- a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
 +++ b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
 @@ -1915,7 +1915,7 @@ function mount(root, api) {
@@ -8,7 +8,7 @@ index 654164a..eabf63c 100644
  
 -		// Top bar: Model + optional Update Pill + Reboot
 +		// Top bar: Hostname + optional Update Pill + Reboot
- 		var modelEl = el('strong', 'mf-model', 'Router');
+ 		var modelEl = el('strong', 'mf-model', 'OpenWrt');
  		var updatePill = el('button', 'mf-update-pill', '');
  		updatePill.type = 'button';
 @@ -2351,14 +2351,10 @@ function mount(root, api) {
