@@ -404,7 +404,7 @@ git clone --depth 1 https://github.com/altman08/luci-app-virtualhere virtualhere
 #git clone --depth 1 https://github.com/hhCodingCat/luci-app-shellcrash
 git clone --depth 1 https://github.com/sbitoh/luci-app-dailyreport
 git clone --depth 1 https://github.com/eamonxg/luci-theme-shadcn
-git clone --depth 1 https://github.com/urbanescavenger/luci-app-passwall-speedtest
+git clone --depth 1 https://github.com/urbanescavenger/CFPick luci-app-cfpick
 git clone --depth 1 https://github.com/Tom13908/luci-app-trusted
 git clone --depth 1 https://github.com/Shuery-Shuai/LuciRtfwUpgrade LuciRtfwUpgrade1 && mv -n LuciRtfwUpgrade1/luci-app-rtfwupgrade ./; rm -rf LuciRtfwUpgrade1
 git clone --depth 1 https://github.com/LianXia233/luci-app-smartmwan
