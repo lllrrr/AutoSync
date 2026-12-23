@@ -1,16 +1,18 @@
 diff --git a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
-index 654164a..0c43d01 100644
+index 654164a..cb71e7b 100644
 --- a/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
 +++ b/luci-app-maofan/htdocs/luci-static/resources/maofan/dashboard.js
-@@ -1915,7 +1915,7 @@ function mount(root, api) {
+@@ -1915,8 +1915,8 @@ function mount(root, api) {
  
  		root.replaceChildren();
  
 -		// Top bar: Model + optional Update Pill + Reboot
+-		var modelEl = el('strong', 'mf-model', 'OpenWrt');
 +		// Top bar: Hostname + optional Update Pill + Reboot
- 		var modelEl = el('strong', 'mf-model', 'OpenWrt');
++		var modelEl = el('strong', 'mf-model', 'Router');
  		var updatePill = el('button', 'mf-update-pill', '');
  		updatePill.type = 'button';
+ 		updatePill.style.display = 'none';
 @@ -2351,14 +2351,10 @@ function mount(root, api) {
  		var quickCard = el('section', 'mf-card mf-quick-card');
  		var quickGrid = add(el('div', 'mf-quick-grid'), [
