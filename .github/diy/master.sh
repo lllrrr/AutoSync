@@ -340,8 +340,8 @@ git clone --depth 1 https://github.com/nooblk-98/luci-app-netstat
 git clone --depth 1 https://github.com/kinmeic/luci-app-naived
 git clone --depth 1 https://github.com/kenzok8/openwrt-clashoo clashoo1 && mv -n clashoo1/*clashoo ./; rm -rf clashoo1
 git clone --depth 1 https://github.com/tpxcer/minigate
-#git clone --depth 1 https://github.com/tpxcer/openwrt-crossdesk-server crossdesk1 && mv -n crossdesk1/package/*crossdesk* ./; rm -rf crossdesk1
-git clone --depth 1 https://github.com/lianzeliu/crossdesk-openwrt crossdesk2 && mv -n crossdesk2/*crossdesk* ./; rm -rf crossdesk2
+git clone --depth 1 https://github.com/tpxcer/openwrt-crossdesk-server crossdesk1 && mv -n crossdesk1/package/*crossdesk* ./; rm -rf crossdesk1
+#git clone --depth 1 https://github.com/lianzeliu/crossdesk-openwrt crossdesk2 && mv -n crossdesk2/*crossdesk* ./; rm -rf crossdesk2
 git clone --depth 1 https://github.com/debugdoctor/luci-app-chinesecalendar
 git clone --depth 1 https://github.com/qsyqn1/luci-app-onlineupgrade
 #git clone --depth 1 https://github.com/qaz69s/luci-app-panda panda1 && mv -n panda1/*panda ./; rm -rf panda1
