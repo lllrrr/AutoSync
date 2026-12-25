@@ -250,7 +250,7 @@ git clone --depth 1 https://github.com/gSpotx2f/luci-app-cpu-status
 git clone --depth 1 https://github.com/gSpotx2f/luci-app-cpu-status-mini
 git clone --depth 1 https://github.com/gSpotx2f/luci-app-disks-info
 #git clone --depth 1 https://github.com/gSpotx2f/luci-app-internet-detector internet-detector1 && mv -n internet-detector1/*internet-detector* ./; rm -rf internet-detector1
-git clone --depth 1 https://github.com/waynesg/luci-app-internet-detector internet-detector1 && mv -n internet-detector1/*internet-detector* ./; rm -rf internet-detector1
+#git clone --depth 1 https://github.com/waynesg/luci-app-internet-detector internet-detector1 && mv -n internet-detector1/*internet-detector* ./; rm -rf internet-detector1
 git clone --depth 1 https://github.com/gSpotx2f/luci-app-interfaces-statistics
 git clone --depth 1 https://github.com/gSpotx2f/luci-app-temp-status
 git clone --depth 1 https://github.com/UnblockNeteaseMusic/luci-app-unblockneteasemusic
@@ -378,7 +378,7 @@ git clone --depth 1 https://github.com/NetForgeCN/luci-app-atomdns atomdns1 && m
 git clone --depth 1 https://github.com/looong-cat/luci-app-netbird netbird1 && mv -n netbird1/*netbird ./; rm -rf netbird1
 git clone --depth 1 https://github.com/c2h2/luci-app-photondns photondns1 && mv -n photondns1/openwrt/*photondns* ./; rm -rf photondns1
 git clone --depth 1 https://github.com/luanmuc/luci-app-systools
-git clone --depth 1 https://github.com/1391959853/luci-app-usbmodem
+#git clone --depth 1 https://github.com/1391959853/luci-app-usbmodem
 #监控公网
 git clone --depth 1 https://github.com/chmod740/luci-app-monitor
 git clone --depth 1 https://github.com/kinmeic/luci-app-bypass
@@ -433,7 +433,7 @@ git clone --depth 1 https://github.com/kasuga77/luci-app-kiri kiri1 && mv -n kir
 git clone --depth 1 https://github.com/tuntun2019/luci-app-pushtools
 git clone --depth 1 https://github.com/kunxiang1/luci-app-lanmon
 git clone --depth 1 https://github.com/wn2try/luci-app-ptb ptb1 && mv -n ptb1/*ptb* ./; rm -rf ptb1
-git clone --depth 1 https://github.com/Cipher2020/luci-app-terminal-manager terminal1 && mv -n terminal1/*terminal* ./; rm -rf terminal1
+git clone --depth 1 https://github.com/Cipher2020/luci-app-terminal-manager
 git clone --depth 1 https://github.com/janany520/luci-app-samba-gui
 git clone --depth 1 https://github.com/Arthur97172/luci-app-switch-manager
 git clone --depth 1 https://github.com/Arthur97172/luci-app-online-upgrade
