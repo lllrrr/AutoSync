@@ -339,7 +339,7 @@ git clone --depth 1 https://github.com/letmebe/luci-app-block-host
 git clone --depth 1 https://github.com/nooblk-98/luci-app-netstat
 git clone --depth 1 https://github.com/kinmeic/luci-app-naived
 git clone --depth 1 https://github.com/kenzok8/openwrt-clashoo clashoo1 && mv -n clashoo1/*clashoo ./; rm -rf clashoo1
-git clone --depth 1 https://github.com/tpxcer/minigate
+git clone --depth 1 https://github.com/tpxcer/MiniGate
 git clone --depth 1 https://github.com/tpxcer/openwrt-crossdesk-server crossdesk1 && mv -n crossdesk1/package/*crossdesk* ./; rm -rf crossdesk1
 #git clone --depth 1 https://github.com/lianzeliu/crossdesk-openwrt crossdesk2 && mv -n crossdesk2/*crossdesk* ./; rm -rf crossdesk2
 git clone --depth 1 https://github.com/debugdoctor/luci-app-chinesecalendar
