@@ -273,7 +273,7 @@ git clone --depth 1 https://github.com/stevenjoezhang/luci-app-cloudflarespeedte
 #git clone --depth 1 https://github.com/kimmax603/luci-app-cloudflarespeedtest
 git clone --depth 1 https://github.com/linkease/nas-packages nas-packages1 && mv -n nas-packages1/network/services/* ./; rm -rf nas-packages1
 git clone --depth 1 https://github.com/linkease/nas-packages-luci nas-packages-luci1 && mv -n nas-packages-luci1/luci/* ./; rm -rf nas-packages-luci1
-#git clone --depth 1 https://github.com/linkease/istore istore1 && mv -n istore1/luci/* ./; rm -rf istore1
+git clone --depth 1 https://github.com/linkease/istore istore1 && mv -n istore1/luci/* ./; rm -rf istore1
 git clone --depth 1 https://github.com/linkease/lcdsimple lcdsimple1 && mvdir lcdsimple1
 git clone --depth 1 https://github.com/kiddin9/luci-app-syscontrol
 git clone --depth 1 https://github.com/4IceG/luci-app-sms-tool sms-tool1 && mv -n sms-tool1/*sms-tool ./; rm -rf sms-tool1
@@ -481,7 +481,7 @@ git_sparse_clone openwrt-25.12 "https://github.com/openwrt/packages" "25packages
 sed -i 's/default LIBCURL_MBEDTLS/default LIBCURL_OPENSSL/g' curl/Config.in
 sed -i 's/title": "daed/title": "DAED/g' luci-app-daed\/root/usr/share/luci/menu.d/luci-app-daed\.json
 git_sparse_clone main "https://github.com/linkease/openwrt-app-actions" "linkeasepack" applications/luci-app-crossdesk applications/luci-app-codeserver applications/luci-app-dpanel applications/luci-app-gogs applications/luci-app-openwebui applications/luci-app-picoclaw-ng applications/luci-app-vaultwarden applications/luci-app-zdinnav
-git_sparse_clone main "https://github.com/istoreos/istore" "istorepack" luci/luci-app-store luci/luci-lib-taskd luci/luci-lib-xterm luci/taskd
+#git_sparse_clone main "https://github.com/istoreos/istore" "istorepack" luci/luci-app-store luci/luci-lib-taskd luci/luci-lib-xterm luci/taskd
 #git_sparse_clone openwrt-24.10 "https://github.com/openwrt/luci" "24luci" modules/luci-lua-runtime
 #!git_sparse_clone master "https://github.com/coolsnowwolf/packages" "ledepack" net/frp
 #!git_sparse_clone master "https://github.com/coolsnowwolf/luci" "ledeluci" applications/luci-app-frpc applications/luci-app-frps
