@@ -223,6 +223,8 @@ git clone --depth 1 https://github.com/sirpdboy/luci-theme-opentopd
 #git clone --depth 1 https://github.com/Jaykwok2999/luci-app-tailscale tailscale1 && mv -n tailscale1/*tailscale ./; rm -rf tailscale1
 git clone --depth 1 https://github.com/whzhni1/luci-app-tailscale tailscale1 && mv -n tailscale1/*tailscale ./; rm -rf tailscale1
 git clone --depth 1 https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community tailscale2 && mv -n tailscale2/*tailscale* ./; rm -rf tailscale2
+git clone --depth 1 https://github.com/permails/luci-app-headscale
+git clone --depth 1 https://github.com/permails/openwrt-headscale headscale
 git clone --depth 1 https://github.com/Thaolga/openwrt-nekobox && mv -n openwrt-nekobox/luci-app-nekobox ./; rm -rf openwrt-nekobox
 #git clone --depth 1 https://github.com/fcshark-org/openwrt-fchomo mihomo1 && mv -n mihomo1/{mihomo,luci-app-fchomo} ./; rm -rf mihomo1
 git clone --depth 1 https://github.com/nikkinikki-org/OpenWrt-nikki && mv -n OpenWrt-nikki/*nikki ./; rm -rf OpenWrt-nikki
