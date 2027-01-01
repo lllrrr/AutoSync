@@ -471,7 +471,9 @@ git clone --depth 1 https://github.com/laoztower/luci-app-simplemesh
 git clone --depth 1 https://github.com/ywgf88/luci-app-monitor_passwall2
 git clone --depth 1 https://github.com/pg-go/luci-app-devicemanager devicemanager1 && mv -n devicemanager1/*devicemanager* ./; rm -rf devicemanager1
 git clone --depth 1 https://github.com/ghlpro/luci-app-rustdesk-server
-
+git clone --depth 1 https://github.com/wukongdaily/luci-app-run run1 && mv -n run1/*run* ./; rm -rf run1
+git clone --depth 1 https://github.com/Arthur97172/luci-app-amneziawg
+#https://github.com/BearHero520/luci-app-amneziawg
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
