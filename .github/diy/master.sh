@@ -448,6 +448,10 @@ git clone --depth 1 https://github.com/Arthur97172/luci-app-tasks
 git clone --depth 1 https://github.com/Arthur97172/luci-app-smartnetpilot
 git clone --depth 1 https://github.com/Arthur97172/luci-app-meshassistant
 git clone --depth 1 https://github.com/huladabang/luci-theme-maofan maofan1 && mv -n maofan1/packages/* ./; rm -rf maofan1
+git clone --depth 1 https://github.com/waynesg/luci-theme-flux
+git clone --depth 1 https://github.com/cheneylaw/luci-theme-lusion
+git clone --depth 1 https://github.com/52Lxcloud/luci-theme-lxinwrt
+git clone --depth 1 https://github.com/mindwolf80/luci-theme-aether
 git clone --depth 1 https://github.com/huladabang/luci-app-device-gateway
 #https://github.com/tian4546/luci-app-device-gateway
 git clone --depth 1 https://github.com/mrjoechen/luci-theme-carbon
