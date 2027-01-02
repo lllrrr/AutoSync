@@ -270,6 +270,7 @@ git clone --depth 1 https://github.com/lvqier/luci-app-dnsmasq-ipset
 #git clone --depth 1 https://github.com/chenmozhijin/turboacc turboacc1 && mv -n turboacc1/luci-app-turboacc ./; rm -rf turboacc1
 #git clone -b package --depth 1 https://github.com/chenmozhijin/turboacc turboacc-packages
 git clone --depth 1 https://github.com/Arthur97172/luci-app-turboacc
+sed -i 's/TurboACC加速/网络加速/g' luci-app-turboacc/po/zh_Hans/turboacc.po
 git clone --depth 1 https://github.com/lucikap/luci-app-nettask nettask1 && mv -n nettask1/*nettask ./; rm -rf nettask1
 git clone --depth 1 https://github.com/torguardvpn/luci-app-easymesh
 #git clone --depth 1 https://github.com/mingxiaoyu/luci-app-cloudflarespeedtest cloudflarespeedtest1 && mv -n cloudflarespeedtest1/applications/luci-app-cloudflarespeedtest ./; rm -rf cloudflarespeedtest1
