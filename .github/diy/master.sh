@@ -149,6 +149,7 @@ git clone --depth 1 https://github.com/whzhni1/luci-app-vnt2 vnt2 && mv -n vnt2/
 git clone --depth 1 https://github.com/weicaixian86/luci-app-vnt2cli vnt2cli && mv -n vnt2cli/*vnt2cli ./; rm -rf vnt2cli
 #git clone --depth 1 https://github.com/wanghlstar/luci-app-vnt2web vnt2web && mv -n vnt2web/*vnt2web ./; rm -rf vnt2web
 git clone --depth 1 https://github.com/virkingz/luci-app-vnt2web vnt2web && mv -n vnt2web/*vnt2web ./; rm -rf vnt2web
+git clone --depth 1 https://github.com/ycscg-org/luci-app-vnt2-web
 git clone --depth 1 https://github.com/sirpdboy/luci-app-taskplan taskplan1 && mv -n taskplan1/luci-app-taskplan ./; rm -rf taskplan1
 #git clone --depth 1 https://github.com/sirpdboy/luci-app-timecontrol timecontrol1 && mv -n timecontrol1/luci-app-timecontrol ./; rm -rf timecontrol1
 #sed -i 's#..translate("Suggested feedback:.*##g' luci-app-timecontrol/luasrc/model/cbi/timecontrol.lua
@@ -464,7 +465,6 @@ git clone --depth 1 https://github.com/sammy0101/luci-app-cfip
 git clone --depth 1 https://github.com/MoyuyuZZZ/luci-app-mosdns-ui
 git clone --depth 1 https://github.com/tcpqueue/luci-app-easynet
 git clone --depth 1 https://github.com/Wenjw28/luci-app-ontoneshot
-git clone --depth 1 https://github.com/ycscg-org/luci-app-vnt2-web
 git clone --depth 1 https://github.com/weicaixian86/luci-app-statedata
 git clone --depth 1 https://github.com/traceless/luci-app-wgmanager wgmanager1 && mv -n wgmanager1/*wgmanager* ./; rm -rf wgmanager1
 git clone --depth 1 https://github.com/sukibayashi/luci-app-yukika
