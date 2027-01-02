@@ -484,6 +484,7 @@ git clone --depth 1 https://github.com/Arthur97172/luci-app-amneziawg
 #https://github.com/BearHero520/luci-app-amneziawg
 git clone --depth 1 https://github.com/DawkliCrypto/luci-app-https-gateway
 git clone --depth 1 https://github.com/sxlwzl/luci-app-gateway-switch
+git clone --depth 1 https://github.com/yinchenglu/istoreos-vlan vlan1 && mv -n vlan1/*vlan* ./; rm -rf vlan1
 
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/packages" "immpack" net/cdnspeedtest net/dae net/daed net/rustdesk-server net/zerotier net/gost net/n2n
 git_sparse_clone openwrt-25.12 "https://github.com/immortalwrt/luci" "immluci" applications/luci-app-autoreboot applications/luci-app-dae applications/luci-app-daed applications/luci-app-zerotier applications/luci-app-gost applications/luci-app-n2n
